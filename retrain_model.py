@@ -1,14 +1,3 @@
-"""
-retrain_model.py — Run this ONCE locally to generate new compatible model
-
-Steps:
-1. Download dataset from Kaggle:
-   https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset
-2. Place CSV in same folder as this file
-3. Run: pip install scikit-learn xgboost pandas numpy joblib
-4. Run: python retrain_model.py
-5. Upload the generated diabetes_xgboost.pkl to GitHub
-"""
 
 import pandas as pd
 import numpy as np
