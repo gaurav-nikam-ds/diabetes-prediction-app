@@ -97,6 +97,18 @@ diabetes-prediction-app/
 
 ---
 
+## 🙋 My Contribution
+
+Individual project. What I did:
+
+- Cleaned the 100,000-record Kaggle dataset and trained an XGBoost classifier with `scale_pos_weight` for the class imbalance
+- Built the retraining script (`retrain_model.py`) and the Streamlit app (`app.py`) with risk tiers
+- Deployed the app live on Streamlit Cloud
+
+## 🧰 Skills Demonstrated
+
+Python | XGBoost | Scikit-learn | Pipelines | Streamlit | Model deployment | Class imbalance handling
+
 ## ⚠️ Disclaimer
 
 Educational purposes only. Not a substitute for medical diagnosis.
