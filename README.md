@@ -11,6 +11,15 @@
 
 ---
 
+## ⚡ At a Glance
+
+| | |
+|:--|:--|
+| **🙋 My role** | Solo build: data cleaning, XGBoost model, retraining script, Streamlit app and deployment |
+| **📈 Result** | Risk score from 8 health inputs, trained on **100,000 patient records** · glucose and HbA1c are the strongest predictors |
+| **🛠️ Stack** | Python · XGBoost · Scikit-learn · Streamlit |
+| **🔗 Live / Source** | [Live app](https://diabetes-prediction-app-pro.streamlit.app/) |
+
 ## 🔍 Key Findings
 
 - **Blood glucose is the strongest single predictor** — patients with glucose >140 mg/dL appear in the diabetic group at dramatically higher rates, even when BMI and age are controlled
