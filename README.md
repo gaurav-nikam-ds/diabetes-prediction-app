@@ -1,6 +1,8 @@
 # 🩺 Diabetes Risk Predictor — Live ML Web App
 
-> **The question:** Given basic health metrics, can we flag individuals at high risk of diabetes before a clinical diagnosis?
+**Reviewer summary:** Educational machine-learning prototype on a public 100,000-record dataset. Demonstrates data preprocessing, imbalance-aware model training, a retraining workflow and an interactive demo. Model outputs are not validated for clinical screening or diagnosis; use only sample or fictional inputs.
+
+> **The question:** How can an educational classifier demonstrate binary prediction and risk-score visualization on public health data?
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io)
@@ -16,22 +18,21 @@
 | | |
 |:--|:--|
 | **🙋 My role** | Solo build: data cleaning, XGBoost model, retraining script, Streamlit app and deployment |
-| **📈 Result** | Risk score from 8 health inputs, trained on **100,000 patient records** · glucose and HbA1c are the strongest predictors |
+| **📈 Result** | Risk score from 8 health inputs, trained on **100,000 dataset records** · glucose and HbA1c are the strongest predictors |
 | **🛠️ Stack** | Python · XGBoost · Scikit-learn · Streamlit |
 | **🔗 Live / Source** | [Live app](https://diabetes-prediction-app-pro.streamlit.app/) |
 
-## 🔍 Key Findings
+## 🔍 Dataset and model findings
 
-- **Blood glucose is the strongest single predictor** — patients with glucose >140 mg/dL appear in the diabetic group at dramatically higher rates, even when BMI and age are controlled
-- **HbA1c >6.5% is the clearest clinical signal** — aligns with real-world diabetes diagnosis thresholds
-- **High BMI alone is not enough** — the combination of high glucose + high HbA1c together is far more predictive than BMI alone
-- **Age increases risk but is secondary** — glucose and HbA1c dominate the model's feature importance
+- Glucose and HbA1c features had the largest documented model importance in the analysed dataset.
+- Model feature importance is dataset-specific and is not a medical interpretation or clinical threshold.
+- Real-world generalization, calibration and clinical validity have not been established.
 
 ---
 
 ## 🎯 Project Overview
 
-End-to-end ML project: data cleaning → model training → deployed as a live web app accessible to anyone. Enter 8 health metrics, instantly get a diabetes risk probability with risk tier (High / Moderate / Low).
+End-to-end ML project: data cleaning → model training → deployed as a live web app accessible to anyone. Enter fictional sample inputs to explore how the classifier displays its output and example tiers.
 
 ---
 
@@ -69,7 +70,7 @@ End-to-end ML project: data cleaning → model training → deployed as a live w
 ## 🚀 Run Locally
 
 ```bash
-git clone https://github.com/gauravnikam777-vision/diabetes-prediction-app
+git clone https://github.com/gaurav-nikam-ds/diabetes-prediction-app
 cd diabetes-prediction-app
 pip install -r requirements.txt
 streamlit run app.py
@@ -126,5 +127,5 @@ Educational purposes only. Not a substitute for medical diagnosis.
 
 ## 👤 Author
 
-**Gaurav Nikam** — Aspiring Data Analyst | MCA Student, Pune
-[LinkedIn](https://www.linkedin.com/in/gaurav-nikam-44842a345) · [GitHub](https://github.com/gauravnikam777-vision) · [Portfolio](https://gaurav-nikam-777.vercel.app)
+**Gaurav Nikam** — Data Analyst | MCA Graduate (2026)
+[LinkedIn](https://www.linkedin.com/in/gaurav-nikam-ds) · [GitHub](https://github.com/gaurav-nikam-ds) · [Portfolio](https://gauravnikam.vercel.app)
